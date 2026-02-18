@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Playfair Display', serif;
+  color: #2c3e2e; /* Cor de texto primária padrão */
+}
+
+.font-sans {
+  font-family: 'Montserrat', sans-serif;
+}
+
+.font-serif {
+  font-family: 'Playfair Display', serif;
+}
+
+.bg-primary {
+  background-color: #2c3e2e;
+}
+
+.text-primary {
+  color: #2c3e2e;
+}
+
+.bg-secondary {
+  background-color: #f5f3ef;
+}
+
+.text-secondary {
+  color: #f5f3ef;
+}
+
+.bg-accent-gold {
+  background-color: #FFD700;
+}
+
+.text-accent-gold {
+  color: #FFD700;
+}
+
+.hover-accent-gold:hover {
+  color: #FFD700;
+}
+
+.bg-accent-coral {
+  background-color: #FF7F50;
+}
+
+.text-accent-coral {
+  color: #FF7F50;
+}
+
+/* Adicione mais classes conforme necessário */

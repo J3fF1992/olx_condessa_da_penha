@@ -1,0 +1,41 @@
+# ============================================================================
+# Condessa da Penha - Minimal Requirements
+# ============================================================================
+# Versão mínima com apenas dependências essenciais para produção
+# Use este arquivo se quiser uma instalação mais leve
+# ============================================================================
+
+# Core Framework
+fastapi==0.115.8
+uvicorn[standard]==0.34.0
+starlette==0.45.3
+
+# Database
+SQLAlchemy==2.0.38
+asyncpg==0.30.0
+psycopg2-binary==2.9.10
+
+# Authentication
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.3.0
+cryptography==44.0.0
+
+# Validation
+pydantic==2.10.6
+pydantic-core==2.27.2
+email-validator==2.2.0
+
+# File Upload
+python-multipart==0.0.20
+
+# Rate Limiting
+slowapi==0.1.9
+
+# Environment
+python-dotenv==1.0.1
+
+# Utilities
+typing-extensions==4.12.2
+python-dateutil==2.9.0.post0
+pytz==2025.1

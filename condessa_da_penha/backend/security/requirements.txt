@@ -1,0 +1,216 @@
+# ============================================================================
+# Condessa da Penha - Backend Requirements
+# ============================================================================
+# Este arquivo contém todas as dependências necessárias para o projeto
+# Última atualização: Janeiro 2025
+# ============================================================================
+
+# ============================================================================
+# CORE FRAMEWORK
+# ============================================================================
+# FastAPI - Framework web moderno e rápido
+fastapi==0.115.8
+
+# Uvicorn - Servidor ASGI de alta performance
+uvicorn[standard]==0.34.0
+
+# Starlette - Framework base do FastAPI
+starlette==0.45.3
+
+# ============================================================================
+# DATABASE & ORM
+# ============================================================================
+# SQLAlchemy - ORM para Python
+SQLAlchemy==2.0.38
+
+# AsyncPG - Driver assíncrono para PostgreSQL
+asyncpg==0.30.0
+
+# psycopg2-binary - Driver PostgreSQL (backup/sync)
+psycopg2-binary==2.9.10
+
+# Alembic - Ferramenta de migração de banco de dados
+alembic==1.14.1
+
+# ============================================================================
+# AUTHENTICATION & SECURITY
+# ============================================================================
+# python-jose - Implementação JWT (JSON Web Tokens)
+python-jose[cryptography]==3.3.0
+
+# passlib - Biblioteca para hash de senhas
+passlib[bcrypt]==1.7.4
+
+# bcrypt - Algoritmo de hash de senhas
+bcrypt==4.3.0
+
+# cryptography - Criptografia e segurança
+cryptography==44.0.0
+
+# ============================================================================
+# VALIDATION & SERIALIZATION
+# ============================================================================
+# Pydantic - Validação de dados e serialização
+pydantic==2.10.6
+pydantic-core==2.27.2
+pydantic-settings==2.6.1
+
+# email-validator - Validação de emails
+email-validator==2.2.0
+
+# annotated-types - Tipos anotados para Pydantic
+annotated-types==0.7.0
+
+# ============================================================================
+# FILE UPLOAD & MULTIPART
+# ============================================================================
+# python-multipart - Suporte para upload de arquivos (multipart/form-data)
+python-multipart==0.0.20
+
+# ============================================================================
+# ENVIRONMENT & CONFIGURATION
+# ============================================================================
+# python-dotenv - Carregamento de variáveis de ambiente (.env)
+python-dotenv==1.0.1
+
+# ============================================================================
+# HTTP & NETWORKING
+# ============================================================================
+# httpx - Cliente HTTP assíncrono (opcional, para testes)
+httpx==0.27.2
+
+# requests - Cliente HTTP síncrono
+requests==2.32.3
+
+# ============================================================================
+# RATE LIMITING
+# ============================================================================
+# slowapi - Rate limiting para FastAPI
+slowapi==0.1.9
+
+# ============================================================================
+# UTILITIES
+# ============================================================================
+# typing-extensions - Extensões de tipos para Python
+typing-extensions==4.12.2
+
+# python-dateutil - Utilitários para manipulação de datas
+python-dateutil==2.9.0.post0
+
+# pytz - Timezone support
+pytz==2025.1
+tzdata==2025.1
+
+# ============================================================================
+# DATA PROCESSING (Opcional - para relatórios/futuro)
+# ============================================================================
+# pandas - Análise de dados (opcional)
+pandas==2.2.3
+
+# numpy - Computação numérica (dependência do pandas)
+numpy==2.2.2
+
+# openpyxl - Leitura/escrita de arquivos Excel (opcional)
+openpyxl==3.1.5
+
+# ============================================================================
+# TESTING & DEVELOPMENT (Opcional)
+# ============================================================================
+# pytest - Framework de testes
+pytest==8.3.4
+pytest-asyncio==0.24.0
+pytest-cov==6.0.0
+
+# Faker - Geração de dados fake para testes
+Faker==37.4.2
+
+# ============================================================================
+# LOGGING & MONITORING
+# ============================================================================
+# psutil - Informações do sistema (opcional)
+psutil==7.0.0
+
+# ============================================================================
+# DEPENDENCIES (Transitivas - mantidas para compatibilidade)
+# ============================================================================
+# Certificados SSL
+certifi==2025.1.31
+
+# Encoding/Decoding
+chardet==5.2.0
+charset-normalizer==3.4.1
+
+# CFFI - Foreign Function Interface
+cffi==1.17.1
+pycparser==2.22
+
+# DNS
+dnspython==2.7.0
+
+# ECDSA - Assinatura digital
+ecdsa==0.19.0
+
+# Et XML File
+et-xmlfile==2.0.0
+
+# Greenlet - Corrotinas
+greenlet==3.1.1
+
+# H11 - HTTP/1.1
+h11==0.14.0
+
+# IDNA - Internacionalização de nomes de domínio
+idna==3.10
+
+# Mako - Template engine (usado pelo Alembic)
+Mako==1.3.9
+MarkupSafe==3.0.2
+
+# PyASN1 - ASN.1
+pyasn1==0.6.1
+
+# RSA - Criptografia RSA
+rsa==4.9
+
+# Setuptools
+setuptools==75.8.0
+
+# Six - Compatibilidade Python 2/3
+six==1.17.0
+
+# Sniffio - Detecção de async/await
+sniffio==1.3.1
+
+# Tenacity - Retry library
+tenacity==9.0.0
+
+# Urllib3 - HTTP client
+urllib3==2.3.0
+
+# Wheel - Pacotes Python
+wheel==0.45.1
+
+# AnyIO - Biblioteca de I/O assíncrona
+anyio==4.8.0
+
+# Click - CLI framework
+click==8.1.8
+
+# ============================================================================
+# NOTAS
+# ============================================================================
+# Para instalar todas as dependências:
+#   pip install -r requirements.txt
+#
+# Para criar um ambiente virtual:
+#   python -m venv venv
+#   source venv/bin/activate  # Linux/Mac
+#   venv\Scripts\activate     # Windows
+#   pip install -r requirements.txt
+#
+# Para atualizar dependências:
+#   pip install --upgrade -r requirements.txt
+#
+# Para gerar requirements.txt a partir do ambiente atual:
+#   pip freeze > requirements.txt
+# ============================================================================
